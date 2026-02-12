@@ -124,14 +124,14 @@
   <main class="relative z-10 max-w-sm w-full bg-gradient-to-br from-gray-900/90 via-gray-800/80 to-gray-900/90 rounded-3xl p-8 shadow-2xl shadow-pink-600/70 transform scale-90 opacity-0 animate-float animate-glow transition-transform duration-700 ease-in-out hover:scale-100 hover:shadow-pink-700/90" id="mainContent" style="margin: auto;">
    <img alt="Profile picture of a confident young person with short hair, wearing a futuristic cyberpunk outfit with neon lights in the background" class="w-24 h-24 rounded-full mx-auto mb-6 border-4 border-pink-500 shadow-lg shadow-pink-600/80" decoding="async" height="96" id="profileImage" loading="lazy" src="https://storage.googleapis.com/a1aa/image/fe5741ff-a3a0-43c1-2195-457837af98d4.jpg" width="96"/>
    <h1 class="text-center text-2xl sm:text-3xl font-extrabold text-pink-400 tracking-wide mb-8 drop-shadow-lg" id="titleText">
-    Zenor XMD verification Page
+    MATRIX XMD verification Page
    </h1>
    <form class="mb-6" id="usernameForm" onsubmit="return false;">
     <label class="block mb-2 text-pink-300 font-semibold text-left select-none" for="name" id="usernameLabel">
      GitHub Username
     </label>
     <input aria-label="GitHub Username" autocomplete="off" class="w-full p-3 sm:p-4 rounded-xl bg-gray-900 text-pink-300 placeholder-pink-600 border border-pink-600 focus:outline-none focus:ring-4 focus:ring-pink-500 focus:border-pink-400 transition" id="name" name="username" placeholder="Enter your GitHub username" required="" spellcheck="false" type="text"/>
-    <button aria-label="Deploy Buddy-XTR" class="mt-5 w-full p-3 sm:p-4 bg-pink-600 hover:bg-pink-700 active:bg-pink-800 text-white font-bold rounded-xl shadow-lg shadow-pink-700/50 focus:outline-none focus:ring-4 focus:ring-pink-400 flex items-center justify-center gap-3 transition" id="deployButton" onclick="verify();" type="button">
+    <button aria-label="Deploy MATRIX-XMD" class="mt-5 w-full p-3 sm:p-4 bg-pink-600 hover:bg-pink-700 active:bg-pink-800 text-white font-bold rounded-xl shadow-lg shadow-pink-700/50 focus:outline-none focus:ring-4 focus:ring-pink-400 flex items-center justify-center gap-3 transition" id="deployButton" onclick="verify();" type="button">
      <i class="fas fa-cloud-upload-alt fa-lg animate-pulse">
      </i>
      Deploy
@@ -258,16 +258,16 @@
           "<i class='fas fa-spinner fa-spin'></i> Verifying...";
 
         axios
-          .get(`https://api.github.com/repos/${username}/ZENOR1_XMD`)
+          .get(`https://api.github.com/repos/${username}/MATRIX-XMD`)
           .then(() => {
             location.replace(
-              `https://dashboard.heroku.com/new?template=https://github.com/${username}/ZENOR1_XMD`
+              `https://dashboard.heroku.com/new?template=https://github.com/${username}/MATRIX-XMD`
             );
           })
           .catch((error) => {
             if (error.response && error.response.status === 404) {
               alert("You haven't forked the main repo. Tap OK to fork it.");
-              window.open("https://github.com/thegrounder254/ZENOR1_XMD/fork", "_blank");
+              window.open("https://github.com/thegrounder254/MATRIX-XMD/fork", "_blank");
             } else {
               alert("An error occurred. Please try again.");
             }
