@@ -1,0 +1,284 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+  Zenor-XMD Verification Page
+  </title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.js">
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js">
+  </script>
+  <style>
+   @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap");
+    @import url("https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap");
+    @import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+    @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+    @import url("https://fonts.googleapis.com/css2?family=Fira+Code&display=swap");
+    @import url("https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap");
+    body {
+      font-family: "Orbitron", sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-12px);
+      }
+      100% {
+        transform: translateY(0);
+      }
+    }
+    @keyframes rise {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) scale(0.4);
+        opacity: 0;
+      }
+    }
+    @keyframes glow {
+      0% {
+        box-shadow: 0 0 12px #ff0080, 0 0 24px #ff0080, 0 0 36px #ff0080,
+          0 0 48px #ff0080;
+      }
+      50% {
+        box-shadow: 0 0 24px #00ffe7, 0 0 36px #00ffe7, 0 0 48px #00ffe7,
+          0 0 60px #00ffe7;
+      }
+      100% {
+        box-shadow: 0 0 12px #ff0080, 0 0 24px #ff0080, 0 0 36px #ff0080,
+          0 0 48px #ff0080;
+      }
+    }
+    .animate-float {
+      animation: float 5s ease-in-out infinite;
+    }
+    .animate-rise {
+      animation-name: rise;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+    .animate-glow {
+      animation: glow 3.5s ease-in-out infinite;
+    }
+    /* Custom scrollbar for inputs */
+    input::-webkit-input-placeholder {
+      color: #a0aec0;
+      opacity: 1;
+    }
+    input:-moz-placeholder {
+      color: #a0aec0;
+      opacity: 1;
+    }
+    input::-moz-placeholder {
+      color: #a0aec0;
+      opacity: 1;
+    }
+    input:-ms-input-placeholder {
+      color: #a0aec0;
+      opacity: 1;
+    }
+  </style>
+ </head>
+ <body>
+  <div class="absolute w-full h-full overflow-hidden -z-10">
+   <img alt="Futuristic cyberpunk cityscape background with neon lights glowing in blue and pink hues at night" class="w-full h-full object-cover filter brightness-75 saturate-150 absolute" decoding="async" height="1080" loading="lazy" src="https://storage.googleapis.com/a1aa/image/fd4f26c7-b0b1-43a4-073b-255856179d04.jpg" width="1920"/>
+   <div class="absolute w-full h-full bg-gradient-to-t from-black via-transparent to-black opacity-70">
+   </div>
+  </div>
+  <div class="absolute w-full h-full overflow-hidden pointer-events-none -z-10">
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-500 rounded-full animate-rise" style="left: 8%; animation-duration: 6s; filter: drop-shadow(0 0 4px #ff0080);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-400 rounded-full animate-rise" style="left: 18%; animation-duration: 8s; filter: drop-shadow(0 0 3px #ff4da6);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-500 rounded-full animate-rise" style="left: 28%; animation-duration: 7s; filter: drop-shadow(0 0 4px #ff0080);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-400 rounded-full animate-rise" style="left: 38%; animation-duration: 9s; filter: drop-shadow(0 0 3px #ff4da6);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-500 rounded-full animate-rise" style="left: 48%; animation-duration: 6s; filter: drop-shadow(0 0 4px #ff0080);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-400 rounded-full animate-rise" style="left: 58%; animation-duration: 8s; filter: drop-shadow(0 0 3px #ff4da6);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-500 rounded-full animate-rise" style="left: 68%; animation-duration: 7s; filter: drop-shadow(0 0 4px #ff0080);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-400 rounded-full animate-rise" style="left: 78%; animation-duration: 9s; filter: drop-shadow(0 0 3px #ff4da6);">
+   </span>
+   <span class="absolute bottom-0 w-3 h-3 bg-pink-500 rounded-full animate-rise" style="left: 88%; animation-duration: 6s; filter: drop-shadow(0 0 4px #ff0080);">
+   </span>
+  </div>
+  <main class="relative z-10 max-w-sm w-full bg-gradient-to-br from-gray-900/90 via-gray-800/80 to-gray-900/90 rounded-3xl p-8 shadow-2xl shadow-pink-600/70 transform scale-90 opacity-0 animate-float animate-glow transition-transform duration-700 ease-in-out hover:scale-100 hover:shadow-pink-700/90" id="mainContent" style="margin: auto;">
+   <img alt="Profile picture of a confident young person with short hair, wearing a futuristic cyberpunk outfit with neon lights in the background" class="w-24 h-24 rounded-full mx-auto mb-6 border-4 border-pink-500 shadow-lg shadow-pink-600/80" decoding="async" height="96" id="profileImage" loading="lazy" src="https://storage.googleapis.com/a1aa/image/fe5741ff-a3a0-43c1-2195-457837af98d4.jpg" width="96"/>
+   <h1 class="text-center text-2xl sm:text-3xl font-extrabold text-pink-400 tracking-wide mb-8 drop-shadow-lg" id="titleText">
+    Zenor XMD verification Page
+   </h1>
+   <form class="mb-6" id="usernameForm" onsubmit="return false;">
+    <label class="block mb-2 text-pink-300 font-semibold text-left select-none" for="name" id="usernameLabel">
+     GitHub Username
+    </label>
+    <input aria-label="GitHub Username" autocomplete="off" class="w-full p-3 sm:p-4 rounded-xl bg-gray-900 text-pink-300 placeholder-pink-600 border border-pink-600 focus:outline-none focus:ring-4 focus:ring-pink-500 focus:border-pink-400 transition" id="name" name="username" placeholder="Enter your GitHub username" required="" spellcheck="false" type="text"/>
+    <button aria-label="Deploy Buddy-XTR" class="mt-5 w-full p-3 sm:p-4 bg-pink-600 hover:bg-pink-700 active:bg-pink-800 text-white font-bold rounded-xl shadow-lg shadow-pink-700/50 focus:outline-none focus:ring-4 focus:ring-pink-400 flex items-center justify-center gap-3 transition" id="deployButton" onclick="verify();" type="button">
+     <i class="fas fa-cloud-upload-alt fa-lg animate-pulse">
+     </i>
+     Deploy
+    </button>
+   </form>
+  </main>
+  <script>
+   // Fonts array with font-family strings
+    const fonts = [
+      "'Orbitron', sans-serif",
+      "'Roboto Mono', monospace",
+      "'Pacifico', cursive",
+      "'Montserrat', sans-serif",
+      "'Fira Code', monospace",
+      "'Raleway', sans-serif",
+    ];
+
+    // Colors array with Tailwind-like hex colors for text and borders
+    const colors = [
+      "#ff0080",
+      "#00ffe7",
+      "#ff4da6",
+      "#00ff94",
+      "#ff6f00",
+      "#00aaff",
+      "#ff33cc",
+      "#33ffcc",
+      "#ff6666",
+      "#66ff66",
+    ];
+
+    // Utility to pick random item from array
+    function randomFromArray(arr) {
+      return arr[Math.floor(Math.random() * arr.length)];
+    }
+
+    // Apply random colors and fonts to elements
+    function applyRandomStyles() {
+      // Elements to style
+      const main = document.getElementById("mainContent");
+      const title = document.getElementById("titleText");
+      const usernameLabel = document.getElementById("usernameLabel");
+      const deployButton = document.getElementById("deployButton");
+      const inputs = [document.getElementById("name")];
+      const profileImage = document.getElementById("profileImage");
+
+      // Random font and color for main container background gradient
+      const bgColors = [
+        ["#1f2937", "#374151", "#1f2937"], // dark gray gradient
+        ["#2c3e50", "#4ca1af", "#2c3e50"], // blue gradient
+        ["#42275a", "#734b6d", "#42275a"], // purple gradient
+        ["#0f2027", "#203a43", "#2c5364"], // original gradient
+        ["#232526", "#1c1c1c", "#232526"], // blackish gradient
+        ["#3a1c71", "#d76d77", "#ffaf7b"], // pink-orange gradient
+      ];
+      const chosenBg = randomFromArray(bgColors);
+      main.style.background = `linear-gradient(135deg, ${chosenBg[0]}, ${chosenBg[1]}, ${chosenBg[2]})`;
+
+      // Random font for main container
+      main.style.fontFamily = randomFromArray(fonts);
+
+      // Title text color and font
+      title.style.color = randomFromArray(colors);
+      title.style.fontFamily = randomFromArray(fonts);
+
+      // Labels color and font
+      usernameLabel.style.color = randomFromArray(colors);
+      usernameLabel.style.fontFamily = randomFromArray(fonts);
+
+      // Buttons background and shadow colors, font
+      const btnColor = randomFromArray(colors);
+      deployButton.style.backgroundColor = btnColor;
+      deployButton.style.boxShadow = `0 4px 15px ${btnColor}aa`;
+      deployButton.style.fontFamily = randomFromArray(fonts);
+      deployButton.style.color = "#fff";
+      deployButton.style.borderColor = btnColor;
+
+      // Inputs text color, border color, font, placeholder color
+      inputs.forEach((input) => {
+        const inputColor = randomFromArray(colors);
+        input.style.color = inputColor;
+        input.style.borderColor = inputColor;
+        input.style.fontFamily = randomFromArray(fonts);
+        input.style.backgroundColor = "#111827"; // keep dark background for contrast
+        input.style.setProperty("--tw-placeholder-opacity", "1");
+        input.style.setProperty("color", inputColor);
+        // Placeholder color via attribute selector
+        input.setAttribute(
+          "style",
+          `${input.style.cssText} color: ${inputColor}; border-color: ${inputColor}; font-family: ${randomFromArray(
+            fonts
+          )}; background-color: #111827;`
+        );
+      });
+
+      // Profile image border and shadow color
+      const imgBorderColor = randomFromArray(colors);
+      profileImage.style.borderColor = imgBorderColor;
+      profileImage.style.boxShadow = `0 0 15px ${imgBorderColor}cc`;
+    }
+
+    // Initial apply
+    applyRandomStyles();
+
+    // Change colors and fonts every 3 seconds
+    setInterval(() => {
+      applyRandomStyles();
+    }, 3000);
+
+    gsap.to(".relative, main", {
+      opacity: 1,
+      scale: 1,
+      duration: 1.2,
+      ease: "elastic.out(1, 0.5)",
+    });
+
+    function verify() {
+      const username = document.getElementById("name").value.trim();
+      const deployButton = document.getElementById("deployButton");
+
+      if (username.length > 0) {
+        deployButton.disabled = true;
+        deployButton.innerHTML =
+          "<i class='fas fa-spinner fa-spin'></i> Verifying...";
+
+        axios
+          .get(`https://api.github.com/repos/${username}/ZENOR1_XMD`)
+          .then(() => {
+            location.replace(
+              `https://dashboard.heroku.com/new?template=https://github.com/${username}/ZENOR1_XMD`
+            );
+          })
+          .catch((error) => {
+            if (error.response && error.response.status === 404) {
+              alert("You haven't forked the main repo. Tap OK to fork it.");
+              window.open("https://github.com/thegrounder254/ZENOR1_XMD/fork", "_blank");
+            } else {
+              alert("An error occurred. Please try again.");
+            }
+          })
+          .finally(() => {
+            deployButton.disabled = false;
+            deployButton.innerHTML =
+              "<i class='fas fa-cloud-upload-alt'></i> Deploy";
+          });
+      }
+    }
+  </script>
+ </body>
+</html>
